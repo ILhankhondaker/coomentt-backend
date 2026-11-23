@@ -1,0 +1,4 @@
+node_modules/
+# Never commit real environment files
+!.env.example
+config.bat
